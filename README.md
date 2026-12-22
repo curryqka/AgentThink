@@ -67,8 +67,8 @@ This philosophy is the design principle of AgentThink: combine multiple driving 
   with final-answer, step-reasoning and tool-use rewards.
 - 📊 **Tool-aware evaluation** — DriveLMM-o1 reasoning metrics plus three new
   tool-use metrics judged by an LLM.
-- 🚀 **Results** — +51.9 % overall reasoning and +33.5 % MCQ over Qwen2.5-VL-7B on
-  DriveLMM-o1.
+- 🚀 **Results** — on DriveLMM-o1, over Qwen2.5-VL-7B: reasoning score 51.77 → 79.68
+  (+53.91 % relative) and MCQ accuracy 37.81 % → 71.35 % (+33.54 percentage points).
 
 <div align="center">
   <img src="assets/AgentThink.png" width="92%" alt="AgentThink framework overview"/>
@@ -76,7 +76,7 @@ This philosophy is the design principle of AgentThink: combine multiple driving 
 
 ## 📰 News
 
-- **2025.10** — Repository refactor: shared inference runner, training code, GRPO
+- **2026.10** — Repository refactor: shared inference runner, training code, GRPO
   rewards, tool-use metrics, unit tests and a complete reproduction guide.
 - **2025.08.20** — AgentThink was accepted to **EMNLP 2025 Findings**.
 - **2025.07.02** — v1.1 released with demo and sample data.
@@ -592,12 +592,12 @@ This project is released under the [Apache License 2.0](LICENSE).
 
 An earlier version is available as [arXiv:2505.15298](https://arxiv.org/abs/2505.15298).
 
-> **Authors:** Kangan Qian\*, Sicong Jiang\*, Yang Zhong\*, Ziang Luo\*, Zilin Huang,
-> Tianze Zhu, Kun Jiang†, Mengmeng Yang, Zheng Fu, Jinyu Miao, Yining Shi,
-> He Zhe Lim, Li Liu, Tianbao Zhou, Huang Yu, Yifei Hu, Guang Li, Guang Chen,
-> Hao Ye†, Lijun Sun, Diange Yang†
+> **Authors:** Kangan Qian\*‡, Sicong Jiang\*, Yang Zhong\*, Ziang Luo\*, Zilin Huang,
+> Tianze Zhu, Kun Jiang†, Mengmeng Yang†, Zheng Fu, Jinyu Miao, Yining Shi,
+> He Zhe Lim, Li Liu, Tianbao Zhou, Hongyi Wang, Huang Yu, Yifei Hu, Guang Li,
+> Guang Chen, Hao Ye†‡, Lijun Sun, Diange Yang†
 >
 > **Affiliations:** ¹ Tsinghua University · ² McGill University ·
 > ³ Xiaomi Corporation · ⁴ University of Wisconsin–Madison
 >
-> \* Equal contribution · † Corresponding author
+> \* Equal contribution · † Corresponding author · ‡ Project leader

@@ -63,7 +63,8 @@
   `key_words`、`Missing_flag`、`next_action`。
 - 🎯 **两阶段训练** —— SFT 预热推理与工具调用，GRPO 用终答、步骤、工具三类奖励继续优化。
 - 📊 **面向工具的评测** —— DriveLMM-o1 推理指标 + 三个 LLM-as-Judge 工具使用指标。
-- 🚀 **效果** —— 在 DriveLMM-o1 上，整体推理较 Qwen2.5-VL-7B 提升 51.9%，MCQ 提升 33.5%。
+- 🚀 **效果** —— 在 DriveLMM-o1 上对比 Qwen2.5-VL-7B：推理总分 51.77 → 79.68（相对提升 53.91%），
+  MCQ 正确率 37.81% → 71.35%（提高 33.54 个百分点）。
 
 <div align="center">
   <img src="assets/AgentThink.png" width="92%" alt="AgentThink 框架图"/>
@@ -71,7 +72,7 @@
 
 ## 📰 动态
 
-- **2025.10** —— 仓库重构：共享推理入口、补齐训练代码、GRPO 奖励、工具指标、单元测试与
+- **2026.10** —— 仓库重构：共享推理入口、补齐训练代码、GRPO 奖励、工具指标、单元测试与
   完整复现指南。
 - **2025.08.20** —— AgentThink 被 **EMNLP 2025 Findings** 接收。
 - **2025.07.02** —— v1.1 发布，包含 demo 与样例数据。
@@ -559,11 +560,11 @@ AgentThink/
 
 早期版本见 [arXiv:2505.15298](https://arxiv.org/abs/2505.15298)。
 
-> **作者：** Kangan Qian\*、Sicong Jiang\*、Yang Zhong\*、Ziang Luo\*、Zilin Huang、
-> Tianze Zhu、Kun Jiang†、Mengmeng Yang、Zheng Fu、Jinyu Miao、Yining Shi、
-> He Zhe Lim、Li Liu、Tianbao Zhou、Huang Yu、Yifei Hu、Guang Li、Guang Chen、
-> Hao Ye†、Lijun Sun、Diange Yang†
+> **作者：** Kangan Qian\*‡、Sicong Jiang\*、Yang Zhong\*、Ziang Luo\*、Zilin Huang、
+> Tianze Zhu、Kun Jiang†、Mengmeng Yang†、Zheng Fu、Jinyu Miao、Yining Shi、
+> He Zhe Lim、Li Liu、Tianbao Zhou、Hongyi Wang、Huang Yu、Yifei Hu、Guang Li、
+> Guang Chen、Hao Ye†‡、Lijun Sun、Diange Yang†
 >
 > **单位：** ¹ 清华大学 · ² 麦吉尔大学 · ³ 小米公司 · ⁴ 威斯康星大学麦迪逊分校
 >
-> \* 同等贡献 · † 通讯作者
+> \* 同等贡献 · † 通讯作者 · ‡ 项目负责人
